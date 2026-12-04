@@ -1,18 +1,26 @@
 # Hi all, my name is John 👋
 
-**Quantitative analyst and data scientist** building and validating credit risk and macroeconomic models.
+**Data Scientist** working on causal inference, experimentation, and machine learning, with a background in forecasting and credit risk modeling.
 
 - Currently developing challenger credit risk models and validating banks' CECL models at a public accounting firm
 - Previously a Senior Research Associate at the **Federal Reserve Bank of Boston**, building forecasting and nowcasting models for monetary policy
 
-I care about models that hold up out of sample: validated against benchmarks, monitored for drift, and engineered to be reproducible.
+I care about models that hold up in the real world: validated against benchmarks, checked for hidden bias, monitored for drift, and engineered to be reproducible.
 
 ---
 
 ## Projects
 
+### 🧪 [A/B Testing & Causal Experimentation Lab](https://github.com/3JSaunders1/ab_testing_causal_experimentation_lab)
+An end-to-end experimentation pipeline on Criteo's **14-million-user** randomized advertising experiment.
+- Power analysis, sample ratio mismatch checks, lift with confidence intervals, sequential testing (mSPRT), and Bayesian ship decisions
+- **Caught confounded randomization** with a propensity diagnostic (z = 12.4) and corrected it with cross-fitted doubly robust estimation: the true ad lift was +0.76 points, not the raw +1.01
+- X-learner uplift models: targeting the **top 20% of users captures 86%** of incremental visits, 4.3x random
+- Instrumental variables to measure the effect of actually seeing an ad, removing a selection bias of about a third
+- Interactive Streamlit dashboard, DuckDB, 75 tests in CI
+
 ### 🔗 [Credit Risk Platform](https://github.com/3JSaunders1/credit-risk-platform)
-An integrated stress-testing platform linking my two projects below: macroeconomic scenarios flow through loan-level PDs into portfolio expected losses (PD × LGD × EAD).
+An integrated stress-testing platform linking my two credit projects: macroeconomic scenarios flow through loan-level PDs into portfolio expected losses (PD × LGD × EAD).
 - Stressed losses for a **$3.62B, 283,000-loan portfolio**, from $238.6M at baseline to $322.2M under a severe recession
 - **Data contracts** and **enforced temporal integrity** (no look-ahead), validated end to end
 - The portfolio's actual 2015 loss lands almost exactly on the Adverse scenario
@@ -38,8 +46,13 @@ A macro stress-testing platform: five forecasting models feeding a dynamic credi
 
 **Languages and data:** Python · SQL · R · PySpark · DuckDB · pandas · NumPy
 **Modeling:** scikit-learn · XGBoost · statsmodels · SciPy · SHAP
-**Engineering:** Docker · FastAPI · Streamlit · pytest · GitHub Actions · Make · Git
+**Causal inference and experimentation:** A/B testing · CUPED · uplift modeling · doubly robust estimation · instrumental variables · Bayesian inference
+**Engineering:** Docker · FastAPI · Streamlit · Plotly · pytest · GitHub Actions · Make · Git
 
 ---
 
-📫 Reach me on [LinkedIn][(https://www.linkedin.com/in/john-saunders-03a650260/)]
+## Connect
+Please feel free to reach out on LinkedIn! 
+💼 [LinkedIn](https://www.linkedin.com/in/john-saunders-03a650260/)
+
+I am open to data science roles in experimentation, causal inference, forecasting, and machine learning. Feel free to reach out.
